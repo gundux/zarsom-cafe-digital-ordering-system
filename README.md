@@ -1,16 +1,16 @@
 # Zarsom Café – Digital Ordering and Management System (Academic Business Systems Project)
 
 > **Group project:** *Helping Zarsom Café Grow in a Competitive Industry* – group **Workaholics Anonymous**
-> **Institution:** IIE Rosebank College, Durban · Bachelor of Information Technology (Business Systems) · Work Integrated Learning project (module XBIT7219, Phase 1)
+> **Institution:** IIE Rosebank International, Durban · Bachelor of Information Technology (Business Systems) · Work Integrated Learning project (module XBIT7219, Phase 1)
 > **Nature of the work:** business analysis, systems analysis and design, and project planning for a **proposed** digital café ordering and management solution. It is a **design and documentation project – no working application was built or is claimed.**
 
 ---
 
 ## 1. Project overview
 
-Zarsom Café (*ZAR Sisters on the Move* Café) is an owner-run café on the ground floor of the Rosebank College Durban campus. It is known to students and staff as "the canteen" and serves fast food (sandwiches, burgers, wraps) and occasional South African dishes.
+Zarsom Café (*ZAR Sisters on the Move* Café) is an owner-run café on the ground floor of the Rosebank International Durban campus. It is known to students and staff as "the canteen" and serves fast food (sandwiches, burgers, wraps) and occasional South African dishes.
 
-The student team chose the café because it was accessible to every member and because one team member had previously worked there. The brief was to investigate operational and customer-experience problems and to propose how technology could help. The team's proposal was a food-ordering application, inspired by delivery platforms such as Uber Eats but tailored to a single campus café.
+The team chose the café because it was accessible to every member and because one team member had previously worked there. The brief was to investigate operational and customer-experience problems and to propose how technology could help. The team's proposal was a food-ordering application, inspired by delivery platforms such as Uber Eats but tailored to a single campus café.
 
 This repository packages the **analysis, models and planning artefacts** from that project:
 
